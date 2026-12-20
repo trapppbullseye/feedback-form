@@ -1,0 +1,8 @@
+[project]
+name = "feedback-form"
+version = "1.0.0"
+description = "feedback-form"
+requires-python = ">=3.9"
+
+[tool.ruff]
+line-length = 100
